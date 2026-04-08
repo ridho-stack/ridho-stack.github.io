@@ -7,6 +7,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        function showme() {
+            //alert("hallo selamat siang");
+            Swal.fire({
+                title: "Halo!",
+                text: "Selamat Siang",
+                icon: "success"
+            });
+        }
+
+        function changeText() {
+            const element = document.getElementById("intro");
+            element.innerHTML = "Sistem Informasi ITS";
+        }
+
+        function changeStyle() {
+            const element = document.getElementById("tombol");
+            element.style.color = "red";
+            element.style.background = "yellow";
+        }
+
+    </script>
+
     <style>
 
         body, html {
@@ -139,6 +163,9 @@
 
 <body>
     <div class="viewport-wrapper">
+                    <button class="btn btn-primary" onclick="showme();"> Show Me </button>
+            <button class="btn btn-primary" onclick="changeText();"> Change Text </button>
+            <button class="btn btn-primary" onclick="changeStyle();"> Change Style </button>
         <div class="page-wrapper shadow-lg">
             <div class="top-icons">
                 <div class="icon-btn"><i class="bi bi-asterisk"></i></div>
